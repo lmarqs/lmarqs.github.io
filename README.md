@@ -27,6 +27,7 @@ _Joined to build Medprev's healthcare marketplace from the ground up, leading en
 - **Infrastructure:** stood up the entire AWS foundation with Terraform, covering VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), wired into Datadog and ArgoCD for observability and GitOps.
 - **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
 - **Data:** designed a data-driven architecture for decision-making: a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
+- **Agentic Development:** introduced end-to-end agentic development across the team, defining agent skills and workflows, reviewing AI-generated work, and setting up projects for AI-assisted delivery.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
