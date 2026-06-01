@@ -12,7 +12,7 @@
 
 ## Summary
 
-Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end — from Terraform and Kubernetes to product code — and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
+Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end, from Terraform and Kubernetes to product code, and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
 
 ---
 
@@ -23,10 +23,10 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 
 _Joined to build Medprev's healthcare marketplace from the ground up, leading engineering across infrastructure, application, and data._
 
-- Led a team of 30 to build and operate a cloud-native marketplace from zero, reaching 5K concurrent users, 150K monthly sales, and R$6M monthly revenue — all at 99.9%+ uptime.
-- **Infrastructure:** stood up the entire AWS foundation with Terraform — VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway) — wired into Datadog and ArgoCD for observability and GitOps.
+- Led a team of 30 to build and operate a cloud-native marketplace from zero, reaching 5K concurrent users, 150K monthly sales, and R$6M monthly revenue, all at 99.9%+ uptime.
+- **Infrastructure:** stood up the entire AWS foundation with Terraform, covering VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), wired into Datadog and ArgoCD for observability and GitOps.
 - **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
-- **Data:** designed a data-driven architecture for decision-making — a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
+- **Data:** designed a data-driven architecture for decision-making: a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
@@ -61,7 +61,7 @@ _Built and optimized payment experiences for global merchants entering the Brazi
 
 _A legacy Java monolith was slowing releases on the credit-card platform._
 
-- Broke the monolith into microservices with Hexagonal Architecture, Docker, WebSphere, and Spring — cutting deployment time by 2 hours.
+- Broke the monolith into microservices with Hexagonal Architecture, Docker, WebSphere, and Spring, cutting deployment time by 2 hours.
 - Modernized the front-end with current tooling while preserving compatibility with legacy code.
 
 ### Objective Solutions — Software Developer
