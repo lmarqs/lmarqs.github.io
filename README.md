@@ -27,7 +27,7 @@ _Hired to build Medprev's healthcare marketplace from zero; grew and led the eng
 - **Platform:** architected the AWS foundation on Terraform, spanning compute (EKS, Fargate, Karpenter, auto-scaling groups), serverless (Lambda, S3, API Gateway), data stores (RDS Serverless with proxy, Elasticsearch), and networking (public/private VPC, load balancers, Elastic IP), with observability and alerting (Datadog, CloudWatch) and GitOps delivery via GitHub and ArgoCD.
 - **Application:** set the engineering standards behind the product, with the team building on Node.js/NestJS and Docker under CI/CD, 12-factor, and hexagonal architecture.
 - **Data & BI:** designed the data architecture for decision-making, a Lakehouse on S3 (Airflow, Glue) feeding QuickSight and Metabase, plus automated anomaly detection over audit logs.
-- **Automation:** drove company-wide tooling (Slack, Google Workspace) and N8N automations that cut backoffice processes from days to minutes.
+- **Automation:** drove company-wide tooling and integrations (Slack, Google Workspace, WhatsApp API, Chatwoot, SendGrid) and N8N automations that cut backoffice processes from days to minutes.
 - **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock) with reusable skills, workflows, and review gates, driving full-team adoption and cutting feature lead time 2 to 6x.
 
 ### Inter — Senior Software Engineer, Core Banking
