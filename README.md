@@ -12,7 +12,7 @@
 
 ## Summary
 
-Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end — from Terraform and Kubernetes to product code — and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
+Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end — from Terraform and Kubernetes to product code — and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms. My background in Mechanical Engineering grounds a systems-thinking approach to architecture and problem-solving.
 
 ---
 
@@ -21,43 +21,48 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### Medprev — Senior Software Engineer Lead
 *Health Care Startup · July 2022 – Present · Curitiba, PR*
 
-- Led a team of 30 across infrastructure, application, and data, creating and maintaining a full cloud-native marketplace handling 5K simultaneous users and 150K sales monthly, sustaining 99.9%+ uptime.
-- **Infrastructure:** built everything from scratch with AWS and Terraform, leveraging VPC, Kubernetes (EKS), Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), integrated with Datadog and ArgoCD.
-- **Application:** established the foundation with Node.js, NestJS, and Docker — automating tests and CI/CD pipelines, applying 12-factor principles and hexagonal architecture.
-- **Data:** designed a data-driven architecture for business decision-making, integrating core products, third-party software, and AI capabilities. Built a Data Lakehouse (data lake + data warehouse) on AWS S3, using Apache Airflow for orchestration and AWS Glue, Kubernetes, and Fargate for processing. Implemented AWS QuickSight and Metabase (with SAML auth) for visualization and reporting.
+_Joined to build Medprev's healthcare marketplace from the ground up, leading engineering across infrastructure, application, and data._
+
+- Led a team of 30 to build and operate a cloud-native marketplace from zero, reaching 5K concurrent users and 150K monthly sales at 99.9%+ uptime.
+- **Infrastructure:** stood up the entire AWS foundation with Terraform — VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway) — wired into Datadog and ArgoCD for observability and GitOps.
+- **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
+- **Data:** designed a data-driven architecture for decision-making — a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
 
-- Helped launch Brazil's instant payments platform (PIX), delivering high-performance Java microservices on AWS with Kubernetes, Terraform, KMS, S3, Kafka, and New Relic.
-- Optimized the daily synchronization of 12M+ PIX keys with BACEN, improving reliability, scalability, auditability, and monitoring.
-- Implemented a robust security layer for PIX key consultations, mitigating malicious usage via advanced blocking mechanisms such as a Token Bucket algorithm using Redis.
-- Automated certificate creation and management for TLS encryption and signatures, ensuring secure and efficient operations.
+_Brazil's central bank mandated instant payments (PIX); Inter had to launch at national scale under a hard regulatory deadline._
+
+- Helped launch PIX by delivering high-performance Java microservices on AWS (Kubernetes, Terraform, KMS, S3, Kafka, New Relic).
+- Re-engineered the daily synchronization of 12M+ PIX keys with BACEN, improving reliability, scalability, auditability, and monitoring.
+- Hardened key-consultation endpoints with a Redis Token-Bucket rate limiter, blocking malicious usage.
+- Automated TLS certificate creation and management for encryption and signing.
 
 ### banco next — Technical Design Authority
 *Bank Startup · August 2020 – July 2021 · Curitiba, PR*
 
-Led a 12-person team in the design of a robust Content Management System (CMS) to meet critical business requirements:
+_A digital bank serving 12M customers needed a compliant, auditable CMS for high-stakes content releases._
 
-- Handled high traffic for a base of 12M customers.
-- Achieved 99.9%+ availability.
-- Ensured strict compliance with business rules and regulations.
-- Implemented auditable processes for content changes and distribution.
-- Designed secure content-release workflows focused on reliability and data integrity.
-- Incorporated advanced security measures to protect sensitive data.
+- Led a 12-person team to design the CMS end to end, sustaining 99.9%+ availability under high traffic.
+- Implemented auditable content-change and distribution workflows to satisfy strict business and regulatory compliance.
+- Designed secure content-release pipelines and advanced safeguards to protect sensitive data and ensure integrity.
 
 ### EBANX — Software Engineer
 *Payment Processing · June 2019 – August 2020 · Curitiba Area, Brazil*
 
-- Designed and implemented software solutions for Uber's payment platform, integrating bank payment slips to expand payment options.
-- Developed and optimized a one-step checkout experience for Shopify merchants, lifting conversion from 20% to 27%.
-- Built a systematized payout system for Shopee's marketplace, accelerating payment processing for Brazilian vendors.
+_Built and optimized payment experiences for global merchants entering the Brazilian market._
+
+- Integrated bank payment slips (boleto) into Uber's payment platform, expanding local payment options.
+- Rebuilt Shopify merchant checkout as a one-step flow, lifting conversion from 20% to 27%.
+- Delivered an automated payout system for Shopee's marketplace, accelerating payments to Brazilian vendors.
 
 ### Bradesco — Senior Java Developer
 *Credit Card · October 2018 – May 2019 · Curitiba, Brazil*
 
-- Transformed a Java back-end into microservices, enhancing scalability and reliability and cutting deployment time by 2 hours, using Hexagonal Architecture, Docker, WebSphere, and the Spring Framework.
-- Spearheaded front-end modernization, integrating modern tooling and frameworks while ensuring compatibility with legacy code.
+_A legacy Java monolith was slowing releases on the credit-card platform._
+
+- Broke the monolith into microservices with Hexagonal Architecture, Docker, WebSphere, and Spring — cutting deployment time by 2 hours.
+- Modernized the front-end with current tooling while preserving compatibility with legacy code.
 
 ### Objective Solutions — Software Developer
 *Consulting · March 2018 – September 2018 · Curitiba, Brazil*
@@ -69,9 +74,10 @@ Led a 12-person team in the design of a robust Content Management System (CMS) t
 ### IANDev Sistemas e Consultoria — Software Developer
 *Consulting · December 2013 – February 2018 · Curitiba, Brazil*
 
-- Engineered integrations of third-party systems using ETL processes, RESTful APIs, and SOAP web services.
-- Developed reports for operational support and strategic decision-making.
-- Built customized, on-demand software solutions for unique client requirements.
+_Delivered custom software and system integrations for a range of client businesses._
+
+- Engineered third-party integrations via ETL processes, RESTful APIs, and SOAP web services.
+- Built operational and strategic reporting alongside bespoke, on-demand software solutions.
 
 ### REUNIDAS Transportadora Rodoviária de Cargas S.A — Logistics Management Trainee
 *January 2011 – March 2012 · Curitiba, PR*
