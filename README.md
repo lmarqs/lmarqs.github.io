@@ -21,7 +21,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### Medprev — Senior Software Engineer Lead
 *Health Care Startup · July 2022 – Present · Curitiba, PR*
 
-- Created and maintained a full cloud-native marketplace handling 5K simultaneous users and 150K sales monthly, sustaining 99.9%+ uptime.
+- Led a team of 30 across infrastructure, application, and data, creating and maintaining a full cloud-native marketplace handling 5K simultaneous users and 150K sales monthly, sustaining 99.9%+ uptime.
 - **Infrastructure:** built everything from scratch with AWS and Terraform, leveraging VPC, Kubernetes (EKS), Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), integrated with Datadog and ArgoCD.
 - **Application:** established the foundation with Node.js, NestJS, and Docker — automating tests and CI/CD pipelines, applying 12-factor principles and hexagonal architecture.
 - **Data:** designed a data-driven architecture for business decision-making, integrating core products, third-party software, and AI capabilities. Built a Data Lakehouse (data lake + data warehouse) on AWS S3, using Apache Airflow for orchestration and AWS Glue, Kubernetes, and Fargate for processing. Implemented AWS QuickSight and Metabase (with SAML auth) for visualization and reporting.
@@ -37,7 +37,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### banco next — Technical Design Authority
 *Bank Startup · August 2020 – July 2021 · Curitiba, PR*
 
-Led the design of a robust Content Management System (CMS) to meet critical business requirements:
+Led a 12-person team in the design of a robust Content Management System (CMS) to meet critical business requirements:
 
 - Handled high traffic for a base of 12M customers.
 - Achieved 99.9%+ availability.
