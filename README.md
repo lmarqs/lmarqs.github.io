@@ -18,10 +18,8 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 
 ## Experience
 
-### Medprev — Senior Software Engineer Lead
+### Medprev — Senior Software Engineer / Tech Lead
 *Health Care Startup · July 2022 – Present · Curitiba, PR*
-
-_Hired to build Medprev's healthcare marketplace from zero; grew and led the engineering team that now runs it._
 
 - Led a team of 30 to launch and scale a cloud-native marketplace from zero to 5K concurrent users, 150K monthly sales, and R$6M monthly revenue at 99.9%+ uptime, establishing the team's Agile process and support framework along the way.
 - **Platform:** architected the AWS foundation on Terraform, spanning compute (EKS, Fargate, Karpenter, auto-scaling groups), serverless (Lambda, S3, API Gateway), data stores (RDS Serverless with proxy, Elasticsearch), and networking (public/private VPC, load balancers, Elastic IP), with observability and alerting (Datadog, CloudWatch) and GitOps delivery via GitHub and ArgoCD.
@@ -33,9 +31,7 @@ _Hired to build Medprev's healthcare marketplace from zero; grew and led the eng
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
 
-_Brazil's central bank mandated instant payments (PIX); Inter had to launch at national scale under a hard regulatory deadline._
-
-- Helped launch PIX by delivering high-performance Java microservices on AWS (Kubernetes, Terraform, KMS, S3, Kafka, New Relic).
+- Helped launch PIX, Brazil's instant-payments platform, delivering high-performance Java microservices on AWS (Kubernetes, Terraform, KMS, S3, Kafka, New Relic).
 - Re-engineered the daily synchronization of 12M+ PIX keys with BACEN, improving reliability, scalability, auditability, and monitoring.
 - Hardened key-consultation endpoints with a Redis Token-Bucket rate limiter, blocking malicious usage.
 - Automated TLS certificate creation and management for encryption and signing.
@@ -43,16 +39,12 @@ _Brazil's central bank mandated instant payments (PIX); Inter had to launch at n
 ### banco next — Technical Design Authority
 *Bank Startup · August 2020 – July 2021 · Curitiba, PR*
 
-_A digital bank serving 12M customers needed a compliant, auditable CMS for high-stakes content releases._
-
-- Led a 12-person team to design the CMS end to end, sustaining 99.9%+ availability under high traffic.
+- Led a 12-person team to design a content management system (CMS) for 12M customers, sustaining 99.9%+ availability under high traffic.
 - Implemented auditable content-change and distribution workflows to satisfy strict business and regulatory compliance.
 - Designed secure content-release pipelines and advanced safeguards to protect sensitive data and ensure integrity.
 
 ### EBANX — Software Engineer
 *Payment Processing · June 2019 – August 2020 · Curitiba Area, Brazil*
-
-_Built and optimized payment experiences for global merchants entering the Brazilian market._
 
 - Integrated bank payment slips (boleto) into Uber's payment platform, expanding local payment options.
 - Created a Shopify one-step checkout, cutting checkout abandonment by 30 percentage points and lifting conversion by 7%.
@@ -60,8 +52,6 @@ _Built and optimized payment experiences for global merchants entering the Brazi
 
 ### Bradesco — Senior Java Developer
 *Credit Card · October 2018 – May 2019 · Curitiba, Brazil*
-
-_A legacy Java monolith was slowing releases on the credit-card platform._
 
 - Broke the monolith into microservices with Hexagonal Architecture, Docker, WebSphere, and Spring, cutting deployment time by 2 hours.
 - Modernized the front-end with current tooling while preserving compatibility with legacy code.
@@ -75,8 +65,6 @@ _A legacy Java monolith was slowing releases on the credit-card platform._
 
 ### IANDev Sistemas e Consultoria — Software Developer
 *Consulting · December 2013 – February 2018 · Curitiba, Brazil*
-
-_Delivered custom software and system integrations for a range of client businesses._
 
 - Engineered third-party integrations via ETL processes, RESTful APIs, and SOAP web services.
 - Built operational and strategic reporting alongside bespoke, on-demand software solutions.
