@@ -53,7 +53,7 @@ _A digital bank serving 12M customers needed a compliant, auditable CMS for high
 _Built and optimized payment experiences for global merchants entering the Brazilian market._
 
 - Integrated bank payment slips (boleto) into Uber's payment platform, expanding local payment options.
-- Rebuilt Shopify merchant checkout as a one-step flow, lifting conversion from 20% to 27%.
+- Rebuilt the Shopify one-step checkout to display local currency and local payment methods, with optional USD settlement for merchants, cutting checkout abandonment by 30 percentage points and lifting conversion by 7 (20% to 27%) in beta.
 - Delivered an automated payout system for Shopee's marketplace, accelerating payments to Brazilian vendors.
 
 ### Bradesco — Senior Java Developer
