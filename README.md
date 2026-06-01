@@ -12,7 +12,7 @@
 
 ## Summary
 
-Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end, from Terraform and Kubernetes to product code, and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
+Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end, from infrastructure to production code, and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
 
 ---
 
