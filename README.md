@@ -1,6 +1,6 @@
 # Lucas Marques
 
-**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · Distributed Systems · Spec Driven Development
+**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · Distributed Systems · Agentic Development
 
 📍 Greater Curitiba, Brazil &nbsp;·&nbsp; He/Him
 
@@ -27,6 +27,7 @@ _Joined to build Medprev's healthcare marketplace from the ground up, leading en
 - **Infrastructure:** stood up the entire AWS foundation with Terraform, covering VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), wired into Datadog and ArgoCD for observability and GitOps.
 - **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
 - **Data:** designed a data-driven architecture for decision-making: a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
+- **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock), authoring agent skills, workflows, and review gates and scaffolding new projects for AI-assisted delivery; drove full-team adoption and cut feature lead time 2 to 6x.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
@@ -103,6 +104,7 @@ _Delivered custom software and system integrations for a range of client busines
 - **Languages:** Bash (12y) · Node.js (8y) · TypeScript (8y) · Java (5y) · Python (4y)
 - **Data:** PostgreSQL (12y) · Elasticsearch (8y) · Analytics Data Pipeline (8y) · Lakehouse (3y) · Apache Airflow (3y) · AWS Glue (3y) · Amazon QuickSight (3y)
 - **Architecture & Practices:** System Integration (12y) · Distributed Systems (10y) · Git (9y) · Hexagonal Architecture (7y) · CI/CD (7y) · Web Development (4y) · 12-Factor (4y)
+- **AI & Agents:** Agentic Development (1y) · AI-Assisted Delivery (1y) · Claude (1y) · Gemini (1y) · AWS Bedrock (1y)
 
 ---
 
