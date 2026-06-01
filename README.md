@@ -28,7 +28,7 @@ _Joined to build Medprev's healthcare marketplace from the ground up, leading en
 - **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
 - **Data:** designed a data-driven architecture for decision-making: a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
 - **Internal Tooling & Automation:** rolled out company-wide workspace tooling (Slack, Google Workspace) and n8n automations, and structured the support framework (triage, automation), cutting backoffice processes from days to minutes.
-- **Monitoring & Alerting:** built end-to-end alerting (Datadog, UptimeRobot, Claude watch) and n8n routines that watch the platform and surface anomalies from CloudWatch audit logs, feeding operational BI.
+- **Monitoring & Alerting:** built end-to-end alerting (Datadog, UptimeRobot, AWS CloudWatch) and n8n routines that watch the platform and surface anomalies from audit logs, feeding operational BI.
 - **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock), authoring agent skills, workflows, and review gates and scaffolding new projects for AI-assisted delivery; drove full-team adoption and cut feature lead time 2 to 6x.
 
 ### Inter — Senior Software Engineer, Core Banking
