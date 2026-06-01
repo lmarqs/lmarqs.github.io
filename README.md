@@ -50,13 +50,13 @@ Led the design of a robust Content Management System (CMS) tailored to critical 
 *June 2019 – August 2020 · Curitiba Area, Brazil*
 
 - Designed and implemented software solutions for Uber's payment platform, integrating bank payment slips to expand payment options.
-- Developed and optimized a one-step checkout experience for Shopify merchants, improving UX and boosting conversion.
+- Developed and optimized a one-step checkout experience for Shopify merchants, lifting conversion from 20% to 27%.
 - Built a systematized payout system for Shopee's marketplace, accelerating payment processing for Brazilian vendors.
 
 ### Bradesco — Senior Java Developer
 *October 2018 – May 2019 · Curitiba, Brazil*
 
-- Transformed a Java back-end into microservices, enhancing scalability, reliability, and deployment using Hexagonal Architecture, Docker, WebSphere, and the Spring Framework.
+- Transformed a Java back-end into microservices, enhancing scalability and reliability and cutting deployment time by 2 hours, using Hexagonal Architecture, Docker, WebSphere, and the Spring Framework.
 - Spearheaded front-end modernization, integrating modern tooling and frameworks while ensuring compatibility with legacy code.
 
 ### Objective Solutions — Software Developer
