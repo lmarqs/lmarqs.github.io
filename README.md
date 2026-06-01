@@ -84,7 +84,7 @@ Led the design of a robust Content Management System (CMS) tailored to critical 
 ## Education
 
 - **Full Cycle** — MBA, Full Cycle Software Architecture *(Feb 2023 – Jun 2025)*
-- **Strides Tech Community** — Head of Technology 5.0, Information Technology *(Jan 2025 – Dec 2025)*
+- **Strides Tech Community** — Head of Technology 5.0, Information Technology *(Feb 2025 – Jun 2025)*
 - **Pontifícia Universidade Católica de Minas Gerais** — Graduate studies, Distributed Software Architecture *(2019 – 2021)*
 - **Universidade Federal do Paraná (UFPR)** — Technician's license, Systems Analysis and Development *(2015 – 2017)*
 - **Universidade Tecnológica Federal do Paraná (UTFPR)** — Bachelor's degree, Mechanical Engineering *(2012 – 2014)*
