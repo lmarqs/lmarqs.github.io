@@ -29,7 +29,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### Inter — Senior Software Engineer, Core Banking
 *July 2021 – June 2022*
 
-- Worked on the launch of the instant payments platform (PIX), building high-performance Java microservices on AWS using Kubernetes, Terraform, KMS, S3, Kafka, and New Relic.
+- Helped launch Brazil's instant payments platform (PIX), delivering high-performance Java microservices on AWS with Kubernetes, Terraform, KMS, S3, Kafka, and New Relic.
 - Optimized the daily synchronization of 12M+ PIX keys with BACEN, improving reliability, scalability, auditability, and monitoring.
 - Implemented a robust security layer for PIX key consultations, mitigating malicious usage via advanced blocking mechanisms such as a Token Bucket algorithm using Redis.
 - Automated certificate creation and management for TLS encryption and signatures, ensuring secure and efficient operations.
