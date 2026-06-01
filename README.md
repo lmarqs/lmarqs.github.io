@@ -37,14 +37,14 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### banco next — Technical Design Authority
 *Bank Startup · August 2020 – July 2021 · Curitiba, PR*
 
-Led the design of a robust Content Management System (CMS) tailored to critical business requirements:
+Led the design of a robust Content Management System (CMS) to meet critical business requirements:
 
-- Handling high traffic for a base of 12M customers.
-- Achieving 99.9%+ availability.
-- Ensuring strict compliance with business rules and regulations.
-- Implementing auditable processes for content changes and distribution.
-- Designing secure content-release workflows focused on reliability and data integrity.
-- Incorporating advanced security measures to protect sensitive data.
+- Handled high traffic for a base of 12M customers.
+- Achieved 99.9%+ availability.
+- Ensured strict compliance with business rules and regulations.
+- Implemented auditable processes for content changes and distribution.
+- Designed secure content-release workflows focused on reliability and data integrity.
+- Incorporated advanced security measures to protect sensitive data.
 
 ### EBANX — Software Engineer
 *Payment Processing · June 2019 – August 2020 · Curitiba Area, Brazil*
