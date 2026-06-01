@@ -4,7 +4,7 @@
 
 📍 Greater Curitiba, Brazil &nbsp;·&nbsp; He/Him
 
-- ✉️ marques.analista@gmail.com
+- ✉️ contato@lucasmarques.pro
 - 🔗 [linkedin.com/in/lmarqs](https://www.linkedin.com/in/lmarqs)
 
 ---
