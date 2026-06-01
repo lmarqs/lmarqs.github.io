@@ -1,6 +1,6 @@
 # Lucas Marques
 
-**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · Distributed Systems · Agentic Development · Spec Driven Development
+**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · Distributed Systems · Agentic Development
 
 📍 Greater Curitiba, Brazil &nbsp;·&nbsp; He/Him
 
