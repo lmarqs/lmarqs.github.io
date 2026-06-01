@@ -6,12 +6,13 @@
 
 - ✉️ contato@lucasmarques.pro
 - 🔗 [linkedin.com/in/lmarqs](https://www.linkedin.com/in/lmarqs)
+- 💻 [github.com/lmarqs](https://github.com/lmarqs)
 
 ---
 
 ## Summary
 
-Software Engineer with 12+ years specializing in business solutions for retail and finance companies. Across my career I've contributed to the design, implementation, and maintenance of software and cloud infrastructure — developing deep expertise across a range of technologies and acting as a bridge between engineering and infrastructure teams, while maintaining a strong passion for continuous learning and growth.
+Senior Software Engineer & Tech Lead with 12+ years building cloud-native platforms for finance and retail. Built and scaled a marketplace to 150K monthly sales at 99.9%+ uptime, and delivered core banking infrastructure (PIX) synchronizing 12M+ keys daily with BACEN. I own systems end to end — from Terraform and Kubernetes to product code — and act as a bridge between engineering and infrastructure teams, with deep expertise across AWS, distributed systems, and data platforms.
 
 ---
 
@@ -90,9 +91,12 @@ Led the design of a robust Content Management System (CMS) tailored to critical 
 
 ---
 
-## Top Skills
+## Skills
 
-`Lakehouse` · `Amazon QuickSight` · `Apache Airflow`
+- **Cloud & Infrastructure:** AWS · Kubernetes (EKS) · Terraform · Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway) · ArgoCD · Datadog · Linux
+- **Languages:** Java · Node.js · TypeScript · Python · Bash
+- **Data:** Lakehouse · Apache Airflow · AWS Glue · Elasticsearch · PostgreSQL · Amazon QuickSight
+- **Architecture & Practices:** Distributed Systems · Hexagonal Architecture · 12-Factor · CI/CD · DevOps · System Integration
 
 ---
 
