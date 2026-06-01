@@ -19,7 +19,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ## Experience
 
 ### Medprev — Senior Software Engineer Lead
-*July 2022 – Present · Curitiba, PR*
+*Health Care Startup · July 2022 – Present · Curitiba, PR*
 
 - Created and maintained a full cloud-native marketplace handling 5K simultaneous users and 150K sales monthly, sustaining 99.9%+ uptime.
 - **Infrastructure:** built everything from scratch with AWS and Terraform, leveraging VPC, Kubernetes (EKS), Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), integrated with Datadog and ArgoCD.
@@ -27,7 +27,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 - **Data:** designed a data-driven architecture for business decision-making, integrating core products, third-party software, and AI capabilities. Built a Data Lakehouse (data lake + data warehouse) on AWS S3, using Apache Airflow for orchestration and AWS Glue, Kubernetes, and Fargate for processing. Implemented AWS QuickSight and Metabase (with SAML auth) for visualization and reporting.
 
 ### Inter — Senior Software Engineer, Core Banking
-*July 2021 – June 2022*
+*Core Banking · July 2021 – June 2022*
 
 - Worked on the launch of the instant payments platform (PIX), building high-performance Java microservices on AWS using Kubernetes, Terraform, KMS, S3, Kafka, and New Relic.
 - Optimized the daily synchronization of 12M+ PIX keys with BACEN, improving reliability, scalability, auditability, and monitoring.
@@ -35,7 +35,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 - Automated certificate creation and management for TLS encryption and signatures, ensuring secure and efficient operations.
 
 ### banco next — Technical Design Authority
-*August 2020 – July 2021 · Curitiba, PR*
+*Bank Startup · August 2020 – July 2021 · Curitiba, PR*
 
 Led the design of a robust Content Management System (CMS) tailored to critical business requirements:
 
@@ -47,27 +47,27 @@ Led the design of a robust Content Management System (CMS) tailored to critical 
 - Incorporating advanced security measures to protect sensitive data.
 
 ### EBANX — Software Engineer
-*June 2019 – August 2020 · Curitiba Area, Brazil*
+*Payment Processing · June 2019 – August 2020 · Curitiba Area, Brazil*
 
 - Designed and implemented software solutions for Uber's payment platform, integrating bank payment slips to expand payment options.
 - Developed and optimized a one-step checkout experience for Shopify merchants, improving UX and boosting conversion.
 - Built a systematized payout system for Shopee's marketplace, accelerating payment processing for Brazilian vendors.
 
 ### Bradesco — Senior Java Developer
-*October 2018 – May 2019 · Curitiba, Brazil*
+*Credit Card · October 2018 – May 2019 · Curitiba, Brazil*
 
 - Transformed a Java back-end into microservices, enhancing scalability, reliability, and deployment using Hexagonal Architecture, Docker, WebSphere, and the Spring Framework.
 - Spearheaded front-end modernization, integrating modern tooling and frameworks while ensuring compatibility with legacy code.
 
 ### Objective Solutions — Software Developer
-*March 2018 – September 2018 · Curitiba, Brazil*
+*Consulting · March 2018 – September 2018 · Curitiba, Brazil*
 
 - Engineered a custom search engine for Liferay CMS by integrating Elasticsearch, improving search accuracy and functionality.
 - Authored development documentation for Liferay 7.1.
 - Partnered with Liferay Inc. to design and implement an Insurance Quotation Platform for a leading American firm, using Liferay Forms and JSP.
 
 ### IANDev Sistemas e Consultoria — Software Developer
-*December 2013 – February 2018 · Curitiba, Brazil*
+*Consulting · December 2013 – February 2018 · Curitiba, Brazil*
 
 - Engineered integrations of third-party systems using ETL processes, RESTful APIs, and SOAP web services.
 - Developed reports for operational support and strategic decision-making.
