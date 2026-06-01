@@ -93,10 +93,10 @@ Led the design of a robust Content Management System (CMS) tailored to critical 
 
 ## Skills
 
-- **Cloud & Infrastructure:** AWS · Kubernetes (EKS) · Terraform · Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway) · ArgoCD · Datadog · Linux
-- **Languages:** Java · Node.js · TypeScript · Python · Bash
-- **Data:** Lakehouse · Apache Airflow · AWS Glue · Elasticsearch · PostgreSQL · Amazon QuickSight
-- **Architecture & Practices:** Distributed Systems · Hexagonal Architecture · 12-Factor · CI/CD · DevOps · System Integration
+- **Cloud & Infrastructure:** Linux (12y) · Serverless (8y) · Cloud Computing (8y) · Docker (8y) · DevOps (7y) · Cloud-Native Architecture (7y) · AWS (6y) · Kubernetes/EKS (6y) · Terraform (6y) · ArgoCD (4y) · Datadog (4y)
+- **Languages:** Bash (12y) · Node.js (8y) · TypeScript (8y) · Java (5y) · Python (4y)
+- **Data:** PostgreSQL (12y) · Elasticsearch (8y) · Analytics Data Pipeline (8y) · Lakehouse (3y) · Apache Airflow (3y) · AWS Glue (3y) · Amazon QuickSight (3y)
+- **Architecture & Practices:** System Integration (12y) · Distributed Systems (10y) · Git (9y) · Hexagonal Architecture (7y) · CI/CD (7y) · Web Development (4y) · 12-Factor (4y)
 
 ---
 
