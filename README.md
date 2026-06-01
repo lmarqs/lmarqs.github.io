@@ -21,16 +21,14 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### Medprev — Senior Software Engineer Lead
 *Health Care Startup · July 2022 – Present · Curitiba, PR*
 
-_Joined to build Medprev's healthcare marketplace from the ground up, leading engineering across infrastructure, application, and data._
+_Hired to build Medprev's healthcare marketplace from zero; grew and led the engineering team that now runs it._
 
-- Led a team of 30 to build and operate a cloud-native marketplace from zero, reaching 5K concurrent users, 150K monthly sales, and R$6M monthly revenue, all at 99.9%+ uptime.
-- **Engineering Process:** established the team's engineering process end to end, from Agile delivery to a structured support framework with triage and automation.
-- **Infrastructure:** stood up the entire AWS foundation with Terraform, covering VPC, EKS, Elasticsearch, and Serverless (Lambda, S3, SQS, SNS, CloudFront, API Gateway), wired into Datadog and ArgoCD for observability and GitOps.
-- **Application:** built the core on Node.js, NestJS, and Docker with automated tests and CI/CD pipelines, following 12-factor and hexagonal architecture.
-- **Data:** designed a data-driven architecture for decision-making: a Data Lakehouse on AWS S3 (Airflow orchestration; Glue, Kubernetes, Fargate processing) surfaced through QuickSight and Metabase (SAML), integrating core products, third-party software, and AI.
-- **Internal Tooling & Automation:** rolled out company-wide workspace tooling (Slack, Google Workspace) and N8N automations, cutting backoffice processes from days to minutes.
-- **Monitoring & Alerting:** built end-to-end alerting (Datadog, UptimeRobot, AWS CloudWatch) and N8N routines that watch the platform and surface anomalies from audit logs, feeding operational BI.
-- **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock), authoring agent skills, workflows, and review gates and scaffolding new projects for AI-assisted delivery; drove full-team adoption and cut feature lead time 2 to 6x.
+- Led a team of 30 to launch and scale a cloud-native marketplace from zero to 5K concurrent users, 150K monthly sales, and R$6M monthly revenue at 99.9%+ uptime, establishing the team's Agile process and support framework along the way.
+- **Platform:** architected the AWS foundation on Terraform, spanning compute (EKS, Fargate, Karpenter, auto-scaling groups), serverless (Lambda, S3, API Gateway), data stores (RDS Serverless with proxy, Elasticsearch), and networking (public/private VPC, load balancers, Elastic IP), with observability and alerting (Datadog, CloudWatch) and GitOps delivery via GitHub and ArgoCD.
+- **Application:** set the engineering standards behind the product, with the team building on Node.js/NestJS and Docker under CI/CD, 12-factor, and hexagonal architecture.
+- **Data & BI:** designed the data architecture for decision-making, a Lakehouse on S3 (Airflow, Glue) feeding QuickSight and Metabase, plus automated anomaly detection over audit logs.
+- **Automation:** drove company-wide tooling (Slack, Google Workspace) and N8N automations that cut backoffice processes from days to minutes.
+- **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock) with reusable skills, workflows, and review gates, driving full-team adoption and cutting feature lead time 2 to 6x.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
