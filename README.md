@@ -1,6 +1,6 @@
 # Lucas Marques
 
-**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · Distributed Systems · Agentic Development
+**Sr Software Engineer** | AWS · Kubernetes · Software Architecture · AIOps
 
 📍 Greater Curitiba, Brazil &nbsp;·&nbsp; He/Him
 
@@ -21,12 +21,13 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ### Medprev — Senior Software Engineer / Tech Lead
 *Health Care Startup · July 2022 – Present · Curitiba, PR*
 
-- Led a team of 30 to launch and scale a cloud-native marketplace from zero to 5K concurrent users, 150K monthly sales, and R$6M monthly revenue at 99.9%+ uptime, establishing the team's Agile process and support framework along the way.
+- Led a team of 30 to launch and scale a cloud-native marketplace from zero to 5.2K concurrent users, 150K+ monthly sales, and R$6M+ monthly revenue at 99.9%+ uptime, establishing the team's Agile process and support framework along the way.
 - **Platform:** architected the AWS foundation on Terraform, spanning compute (EKS, Fargate, Karpenter, auto-scaling groups), serverless (Lambda, S3, API Gateway), data stores (RDS Serverless with proxy, Elasticsearch), and networking (public/private VPC, load balancers, Elastic IP), with observability and alerting (Datadog, CloudWatch) and GitOps delivery via GitHub and ArgoCD.
 - **Application:** set the engineering standards behind the product, with the team building on Node.js/NestJS and Docker under CI/CD, 12-factor, and hexagonal architecture.
 - **Data & BI:** designed the data architecture for decision-making, a Lakehouse on S3 (Airflow, Glue) feeding QuickSight and Metabase, plus automated anomaly detection over audit logs.
 - **Automation:** drove company-wide tooling and integrations (Slack, Google Workspace, WhatsApp API, Chatwoot, SendGrid) and N8N automations that cut backoffice processes from days to minutes.
 - **Agentic Development:** pioneered the team's end-to-end agentic development practice (Claude, Gemini, GitHub, AWS Bedrock) with reusable skills, workflows, and review gates, driving full-team adoption and cutting feature lead time 2 to 6x.
+- **AIOps:** implemented AI-driven platform operations over IaC, keeping hundreds of services continuously updated and well configured, auto-discovering active and latent issues via Datadog/CloudWatch signals, and cutting infrastructure cost by 35%.
 
 ### Inter — Senior Software Engineer, Core Banking
 *Core Banking · July 2021 – June 2022*
@@ -80,7 +81,7 @@ Senior Software Engineer & Tech Lead with 12+ years building cloud-native platfo
 ## Education
 
 - **Full Cycle** — MBA, Full Cycle Software Architecture *(Feb 2023 – Jun 2025)*
-- **Strides Tech Community** — Head of Technology 5.0, Information Technology *(Feb 2025 – Jun 2025)*
+- **Strides Tech Community** — Head of Technology 5.0, Information Technology *(Jan 2025 – Dec 2025)*
 - **Pontifícia Universidade Católica de Minas Gerais** — Graduate studies, Distributed Software Architecture *(2019 – 2021)*
 - **Universidade Federal do Paraná (UFPR)** — Technician's license, Systems Analysis and Development *(2015 – 2017)*
 - **Universidade Tecnológica Federal do Paraná (UTFPR)** — Bachelor's degree, Mechanical Engineering *(2012 – 2014)*
