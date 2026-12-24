@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Marques, Senior Software Engineer</title>
+<meta name="description" content="Lucas Marques is a senior software engineer in Curitiba, Brazil, working on AWS, Kubernetes and software architecture. Introduction and open source projects.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://lmarqs.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314264a'/%3E%3Cpath d='M11 7h4v14h8v4H11z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("assets/familjen-grotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  --ground: #f3f7f9;
+  --ink: #14264a;
+  --link: #1b47c4;
+  --band: #14264a;
+  --accent: #ffc928;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0e1a34;
+    --ink: #e8f0f4;
+    --link: #a9c8ff;
+    --band: #1d3565;
+  }
+}
+* { box-sizing: border-box; margin: 0; }
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1.125rem/1.5 "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+}
+.wrap { max-width: 76rem; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: .06em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+ul { padding: 0; list-style: none; }
+p { text-wrap: pretty; }
+
+.hero { background: var(--band); color: #fff; }
+.hero .wrap {
+  padding-top: clamp(3rem, 8vw, 6.5rem);
+  padding-bottom: clamp(3rem, 8vw, 6.5rem);
+}
+h1 { font-size: clamp(3.25rem, 12.5vw, 9.5rem); font-weight: 700; line-height: .88; letter-spacing: -.045em; margin-left: -.045em; }
+.role { margin-top: clamp(1.25rem, 3vw, 2.25rem); color: var(--accent); font-size: 1.375rem; font-weight: 600; line-height: 1.3; }
+.intro { max-width: 38em; margin-top: 1rem; font-size: 1.25rem; }
+.contact { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1.75rem; }
+.contact a { display: inline-flex; align-items: center; gap: .5rem; color: #fff; }
+.contact svg { width: 1.375rem; height: 1.375rem; flex: none; color: var(--accent); }
+
+.projects { padding-top: clamp(3rem, 7vw, 5rem); padding-bottom: 5rem; }
+h2 { font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 700; line-height: 1.1; letter-spacing: -.03em; }
+.area { display: grid; grid-template-columns: 19rem 1fr; gap: 1rem 2rem; margin-top: 3.5rem; }
+h3 { display: flex; align-items: center; align-self: start; gap: 1rem; font-size: 1.5rem; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; }
+.icon { display: grid; place-items: center; flex: none; width: 4.5rem; height: 4.5rem; border-radius: 14px; background: var(--band); color: var(--accent); }
+.icon svg { width: 2.75rem; height: 2.75rem; }
+.area li + li { margin-top: 1.5rem; }
+.area li a { font-size: 1.375rem; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
+.area li p { margin-top: .2rem; max-width: 38em; }
+
+@media (max-width: 56rem) {
+  .area { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <h1>Lucas Marques</h1>
+    <p class="role">Senior Software Engineer in Curitiba, Brazil</p>
+    <p class="intro">I have more than 12 years of experience building cloud-native platforms for finance, retail and health care. I work across infrastructure and application code, mainly with AWS, Kubernetes, Terraform and distributed systems.</p>
+    <ul class="contact">
+      <li><a href="https://github.com/lmarqs"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/lmarqs"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
+      <li><a href="mailto:contato@lucasmarques.pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>contato@lucasmarques.pro</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap projects">
+    <h2>Open source projects</h2>
+    <section class="area">
+      <h3><span class="icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6 42 15 24 24 6 15z"/><path d="m6 24 18 9 18-9"/><path d="m6 33 18 9 18-9"/></svg></span>Infrastructure</h3>
+      <ul>
+        <li><a href="https://github.com/lmarqs/terraform-ui">terraform-ui</a><p>Interactive terminal UI for Terraform: review plans, assess risk and run targeted applies.</p></li>
+      </ul>
+    </section>
+    <section class="area">
+      <h3><span class="icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 24c-4-6-7-9-11-9a9 9 0 0 0 0 18c4 0 7-3 11-9s7-9 11-9a9 9 0 0 1 0 18c-4 0-7-3-11-9z"/></svg></span>DevOps</h3>
+      <ul>
+        <li><a href="https://github.com/lmarqs/kubeseal-ui">kubeseal-ui</a><p>Terminal tool for creating Bitnami SealedSecrets for Kubernetes, with no kubeseal binary required.</p></li>
+        <li><a href="https://github.com/lmarqs/aws-credential-helper">aws-credential-helper</a><p>Supplies temporary AWS credentials to Docker, Helm, pnpm, uv, kubectl and Git. Proof of concept.</p></li>
+      </ul>
+    </section>
+    <section class="area">
+      <h3><span class="icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="16" width="32" height="24" rx="6"/><path d="M24 16V8M3 26v6M45 26v6M18 26v3M30 26v3M19 35h10"/><circle cx="24" cy="6" r="2"/></svg></span>Agents</h3>
+      <ul>
+        <li><a href="https://github.com/lmarqs/the-cook">the-cook</a><p>Manages repository configuration for teams working with coding agents, using reusable recipes and a reviewable diff.</p></li>
+        <li><a href="https://github.com/lmarqs/skills">skills</a><p>Agent skills for architecture decisions, SQL migrations, code comments and technical writing.</p></li>
+      </ul>
+    </section>
+    <section class="area">
+      <h3><span class="icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="12" width="24" height="24" rx="3"/><rect x="20" y="20" width="8" height="8" rx="1"/><path d="M18 12V5M24 12V5M30 12V5M18 43v-7M24 43v-7M30 43v-7M12 18H5M12 24H5M12 30H5M43 18h-7M43 24h-7M43 30h-7"/></svg></span>Embedded systems</h3>
+      <ul>
+        <li><a href="https://github.com/lmarqs/robomania">robomania</a><p>Driver library and sketches for a 1:10 RC car based on the ESP32.</p></li>
+        <li><a href="https://github.com/lmarqs/libra">libra</a><p>Self-balancing beam on an ESP32 for experimenting with PID control.</p></li>
+        <li><a href="https://github.com/lmarqs/blinky">blinky</a><p>ESP-01S lamp controller, configured from a browser over its own Wi-Fi hotspot.</p></li>
+        <li><a href="https://github.com/lmarqs/attiny-pass-key">attiny-pass-key</a><p>ATtiny85 firmware that acts as a USB keyboard and types a preset password. Educational project.</p></li>
+      </ul>
+    </section>
+</main>
+</body>
+</html>
