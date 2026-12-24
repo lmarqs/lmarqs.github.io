@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lmarqs.github.io/terraform-ui/sitemap.xml
+Sitemap: https://lmarqs.github.io/the-cook/sitemap.xml
